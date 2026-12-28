@@ -476,6 +476,13 @@
       "howSold": "Como pó em frascos (muitas vezes de 50 mg ou 100 mg) para reconstituição, e em muitos produtos tópicos para a pele.",
       "bottomLine": "O uso cosmético tópico é comum; o uso injetável está em fase de pesquisa. Se é adequado, legal ou seguro para alguma pessoa é uma decisão dela com um profissional de saúde habilitado."
     },
+    "ahk-cu": {
+      "teaser": "Um peptídeo de cobre estudado por seu efeito nos folículos capilares.",
+      "whatItIs": "Um tripeptídeo sintético que se liga ao cobre (alanina, histidina, lisina), parente próximo do GHK-Cu.",
+      "studiedFor": "Estudado para o crescimento capilar. O principal trabalho é um estudo de laboratório de 2007 com folículos capilares humanos isolados e células cultivadas. Não há ensaios clínicos estabelecidos.",
+      "howSold": "Como pó liofilizado em frascos, geralmente de 50 mg ou 100 mg em vendedores de peptídeos, reconstituído com água bacteriostática, e em alguns produtos tópicos.",
+      "bottomLine": "A evidência é inicial e de laboratório. Se é apropriado, legal ou seguro para alguém é uma decisão da própria pessoa e de um profissional de saúde habilitado."
+    },
     "ipamorelin": {
       "teaser": "Um peptídeo estudado por como o corpo libera hormônio do crescimento.",
       "whatItIs": "Um peptídeo sintético que sinaliza para a hipófise. É classificado como secretagogo do hormônio do crescimento.",
@@ -587,6 +594,48 @@
       "studiedFor": "Examinado para sensibilidade à insulina, regulação metabólica e biologia do exercício, sobretudo em trabalhos com animais e em laboratório. O único estudo em humanos publicado até hoje usou administração intravenosa, enquanto quase todos os protocolos que circulam descrevem injeção subcutânea. Os números de dosagem amplamente citados na internet são, portanto, extrapolados e não testados.",
       "howSold": "Como pó liofilizado em frascos, comumente de 5 mg ou 10 mg, reconstituído com água bacteriostática. Congelar e descongelar repetidamente o degrada, então a solução reconstituída é mantida refrigerada em vez de recongelada.",
       "bottomLine": "Não é aprovado pela FDA para nenhum uso, e a evidência em humanos é muito limitada. Se é adequado, legal ou seguro para alguma pessoa é uma decisão dela com um profissional de saúde habilitado."
+    },
+    "thymosin-beta-4": {
+      "teaser": "Uma proteína natural, estudada na cicatrização de feridas.",
+      "whatItIs": "A forma completa da timosina beta-4, uma proteína de 43 aminoácidos presente na maioria das células humanas, onde se liga à actina e participa do movimento e do reparo celular. É um composto diferente do TB-500, um fragmento sintético curto, embora os vendedores às vezes usem os dois nomes como se fossem o mesmo.",
+      "studiedFor": "Estudada em laboratório e em animais para cicatrização de feridas, reparo do tecido cardíaco e inflamação. Os ensaios em humanos testaram principalmente formulações tópicas e oftálmicas, não injeções. A evidência da forma injetada vendida na internet é escassa.",
+      "howSold": "Como pó liofilizado em frascos, comumente de 5 mg ou 10 mg, reconstituído com água bacteriostática. O certificado de análise mostra se um frasco contém a proteína completa ou apenas o fragmento.",
+      "bottomLine": "Não é aprovada pela FDA para nenhum uso. Se é adequada, legal ou segura para alguma pessoa é uma decisão dela com um profissional de saúde habilitado."
+    },
+    "snap-8": {
+      "teaser": "Um peptídeo cosmético usado em cuidados com a pele, sem dados injetáveis.",
+      "whatItIs": "Acetil octapeptídeo-3, um peptídeo sintético de oito aminoácidos. É uma versão mais longa do Argireline (acetil hexapeptídeo-8) e foi desenhado para se parecer com uma parte de uma proteína chamada SNAP-25.",
+      "studiedFor": "Usado em cuidados tópicos da pele para linhas de expressão. Estudos de laboratório analisam como ele interfere no complexo SNARE, um conjunto de proteínas envolvidas na sinalização entre nervo e músculo. Não há estudos de injeção em humanos, e a evidência cosmética é pequena e em grande parte relatada pelos fabricantes.",
+      "howSold": "Sobretudo como ingrediente em cremes e séruns. Fornecedores de pesquisa também o vendem como pó liofilizado, comumente de 5 mg ou 10 mg.",
+      "bottomLine": "Um ingrediente cosmético, não um medicamento aprovado, sem dados injetáveis em humanos. Se algum uso é adequado, legal ou seguro para uma pessoa é uma decisão dela com um profissional de saúde habilitado."
+    },
+    "kpv": {
+      "teaser": "Um fragmento de três aminoácidos de um hormônio natural, estudado na inflamação.",
+      "whatItIs": "Um tripeptídeo formado por lisina, prolina e valina, muitas vezes escrito Lys-Pro-Val. São os três últimos aminoácidos do alfa-MSH, um hormônio que o corpo produz.",
+      "studiedFor": "Examinado em modelos de laboratório e em animais de inflamação, sobretudo no intestino e na pele, por como afeta a sinalização imunológica. Os dados em humanos são mínimos, então os protocolos vistos na internet são extrapolados e não testados.",
+      "howSold": "Como pó liofilizado em frascos, comumente de 5, 10 ou 30 mg, reconstituído com água bacteriostática. Também é vendido em cápsulas orais, que são um produto diferente.",
+      "bottomLine": "Não é aprovado pela FDA para nenhum uso, e a evidência em humanos é muito limitada. Se é adequado, legal ou seguro para alguma pessoa é uma decisão dela com um profissional de saúde habilitado."
+    },
+    "ll-37": {
+      "teaser": "O único peptídeo catelicidina que os humanos produzem, estudado na defesa imunológica.",
+      "whatItIs": "Um peptídeo de 37 aminoácidos, o único membro da família das catelicidinas produzido por humanos. É cortado de uma proteína maior e faz parte da primeira linha de defesa imunológica do corpo.",
+      "studiedFor": "Estudado por sua atividade antimicrobiana, cicatrização de feridas e sinalização imunológica, sobretudo em laboratório e em animais. Um pequeno ensaio em humanos testou uma forma tópica em úlceras de perna. A evidência do uso injetado é escassa.",
+      "howSold": "Como pó liofilizado em frascos, comumente de 2, 5 ou 10 mg, reconstituído com água bacteriostática.",
+      "bottomLine": "Não é aprovado pela FDA para nenhum uso, e a evidência em humanos é muito limitada. Se é adequado, legal ou seguro para alguma pessoa é uma decisão dela com um profissional de saúde habilitado."
+    },
+    "vip": {
+      "teaser": "Um neuropeptídeo presente no intestino, nos pulmões e no cérebro.",
+      "whatItIs": "O peptídeo intestinal vasoativo, uma molécula de sinalização de 28 aminoácidos que o corpo produz no intestino, nos pulmões, no cérebro e no sistema imunológico. A forma sintética se chama aviptadil.",
+      "studiedFor": "Estudado por seus efeitos nos vasos sanguíneos, na função pulmonar, na motilidade intestinal e na sinalização imunológica. O aviptadil foi testado em ensaios clínicos para condições pulmonares e circulatórias. A evidência de injetar o pó de pesquisa vendido na internet é escassa.",
+      "howSold": "Fornecedores de pesquisa o vendem como pó liofilizado, comumente de 5 mg ou 10 mg, reconstituído com água bacteriostática. Catálogos químicos vendem quantidades bem menores, de frações de miligrama a alguns miligramas, apenas para uso em laboratório.",
+      "bottomLine": "Não é aprovado pela FDA como vendido por fornecedores de pesquisa, e a evidência em humanos do pó injetado é limitada. Se é adequado, legal ou seguro para alguma pessoa é uma decisão dela com um profissional de saúde habilitado."
+    },
+    "kisspeptin-10": {
+      "teaser": "Um peptídeo curto de sinalização reprodutiva, estudado em endocrinologia.",
+      "whatItIs": "Um fragmento de 10 aminoácidos da kisspeptina, um hormônio que age no cérebro para desencadear a liberação do hormônio liberador de gonadotrofina, que fica no início da cadeia de hormônios reprodutivos.",
+      "studiedFor": "Estudado em endocrinologia reprodutiva, incluindo como estimula o hormônio luteinizante e o hormônio folículo-estimulante. O trabalho em humanos usou infusões ou injeções programadas sob supervisão clínica, não os esquemas que circulam na internet.",
+      "howSold": "Como pó liofilizado em frascos, comumente de 5 mg ou 10 mg em vendedores de peptídeos e de 1 mg em catálogos químicos, reconstituído com água bacteriostática.",
+      "bottomLine": "Não é aprovado pela FDA para nenhum uso. Se é adequado, legal ou seguro para alguma pessoa é uma decisão dela com um profissional de saúde habilitado."
     }
   },
   "emails": {

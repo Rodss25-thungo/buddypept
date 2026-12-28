@@ -476,6 +476,13 @@
       "howSold": "As a powder in vials (often 50 mg or 100 mg) for reconstitution, and in many topical skincare products.",
       "bottomLine": "Topical cosmetic use is common; injectable use is research-stage. Whether it is appropriate, legal, or safe for any person is a decision for that person and a licensed healthcare provider."
     },
+    "ahk-cu": {
+      "teaser": "A copper peptide studied for hair follicles.",
+      "whatItIs": "A synthetic copper-binding tripeptide (alanine, histidine, lysine), a close relative of GHK-Cu.",
+      "studiedFor": "Studied for hair growth. The main work is a 2007 laboratory study on isolated human hair follicles and cultured cells. No human trials are established.",
+      "howSold": "As a freeze-dried powder in vials, commonly 50 mg or 100 mg from peptide sellers, reconstituted with bacteriostatic water, and in some topical products.",
+      "bottomLine": "The evidence is early and laboratory-based. Whether it is appropriate, legal, or safe for any person is a decision for that person and a licensed healthcare provider."
+    },
     "ipamorelin": {
       "teaser": "A peptide studied for how the body releases growth hormone.",
       "whatItIs": "A synthetic peptide that signals the pituitary gland. It is classed as a growth hormone secretagogue.",
@@ -587,6 +594,48 @@
       "studiedFor": "Examined for insulin sensitivity, metabolic regulation, and exercise biology, mostly in animal and laboratory work. The one human study published to date used intravenous administration, while nearly all circulating protocols describe subcutaneous injection. The dosing figures widely quoted online are therefore extrapolated rather than tested.",
       "howSold": "As a freeze-dried powder in vials, commonly 5 mg or 10 mg, reconstituted with bacteriostatic water. Repeated freezing and thawing degrades it, so reconstituted solution is kept refrigerated rather than refrozen.",
       "bottomLine": "Not FDA-approved for any use, and the human evidence is very limited. Whether it is appropriate, legal, or safe for any person is a decision for that person and a licensed healthcare provider."
+    },
+    "thymosin-beta-4": {
+      "teaser": "A naturally occurring protein, studied in wound healing.",
+      "whatItIs": "The full-length form of thymosin beta-4, a 43-amino-acid protein found in most human cells, where it binds actin and takes part in cell movement and repair. It is a different compound from TB-500, a short synthetic fragment, though sellers sometimes use the two names for each other.",
+      "studiedFor": "Studied in the lab and in animals for wound healing, heart tissue repair, and inflammation. Human trials have mostly tested topical and eye formulations, not injections. Evidence for the injected form sold online is thin.",
+      "howSold": "As a freeze-dried powder in vials, commonly 5 mg or 10 mg, reconstituted with bacteriostatic water. The certificate of analysis shows whether a vial holds the full protein or only the fragment.",
+      "bottomLine": "Not FDA-approved for any use. Whether it is appropriate, legal, or safe for any person is a decision for that person and a licensed healthcare provider."
+    },
+    "snap-8": {
+      "teaser": "A cosmetic peptide used in skincare, with no injectable data.",
+      "whatItIs": "Acetyl octapeptide-3, an eight-amino-acid synthetic peptide. It is a longer version of Argireline (acetyl hexapeptide-8) and is designed to resemble part of a protein called SNAP-25.",
+      "studiedFor": "Used in topical skincare for expression lines. Lab studies look at how it interferes with the SNARE complex, a set of proteins involved in nerve-to-muscle signalling. There are no human injection studies, and the cosmetic evidence is small and mostly reported by manufacturers.",
+      "howSold": "Mostly as an ingredient in creams and serums. Research suppliers also sell it as a freeze-dried powder, commonly 5 mg or 10 mg.",
+      "bottomLine": "A cosmetic ingredient, not an approved drug, with no injectable human data. Whether any use is appropriate, legal, or safe for a person is a decision for that person and a licensed healthcare provider."
+    },
+    "kpv": {
+      "teaser": "A three-amino-acid fragment of a natural hormone, studied in inflammation.",
+      "whatItIs": "A tripeptide made of lysine, proline, and valine, often written Lys-Pro-Val. It is the last three amino acids of alpha-MSH, a hormone the body makes.",
+      "studiedFor": "Examined in laboratory and animal models of inflammation, especially in the gut and skin, for how it affects immune signalling. Human data is minimal, so the protocols seen online are extrapolated rather than tested.",
+      "howSold": "As a freeze-dried powder in vials, commonly 5, 10, or 30 mg, reconstituted with bacteriostatic water. It is also sold as oral capsules, which are a different product.",
+      "bottomLine": "Not FDA-approved for any use, and the human evidence is very limited. Whether it is appropriate, legal, or safe for any person is a decision for that person and a licensed healthcare provider."
+    },
+    "ll-37": {
+      "teaser": "The one cathelicidin peptide humans make, studied in immune defense.",
+      "whatItIs": "A 37-amino-acid peptide, the only member of the cathelicidin family made by humans. It is cut from a larger protein and forms part of the body's first line of immune defense.",
+      "studiedFor": "Studied for antimicrobial activity, wound healing, and immune signalling, mostly in the lab and in animals. A small human trial tested a topical form on leg ulcers. Evidence for injected use is thin.",
+      "howSold": "As a freeze-dried powder in vials, commonly 2, 5, or 10 mg, reconstituted with bacteriostatic water.",
+      "bottomLine": "Not FDA-approved for any use, and the human evidence is very limited. Whether it is appropriate, legal, or safe for any person is a decision for that person and a licensed healthcare provider."
+    },
+    "vip": {
+      "teaser": "A neuropeptide found in the gut, lungs, and brain.",
+      "whatItIs": "Vasoactive intestinal peptide, a 28-amino-acid signalling molecule the body makes in the gut, lungs, brain, and immune system. The synthetic form is called aviptadil.",
+      "studiedFor": "Studied for its effects on blood vessels, lung function, gut movement, and immune signalling. Aviptadil has been tested in clinical trials for lung and circulatory conditions. Evidence for injecting the research powder sold online is thin.",
+      "howSold": "Research suppliers sell it as a freeze-dried powder, commonly 5 mg or 10 mg, reconstituted with bacteriostatic water. Chemical catalogs sell much smaller amounts, from fractions of a milligram to a few milligrams, for lab use only.",
+      "bottomLine": "Not FDA-approved as sold by research suppliers, and the human evidence for the injected powder is limited. Whether it is appropriate, legal, or safe for any person is a decision for that person and a licensed healthcare provider."
+    },
+    "kisspeptin-10": {
+      "teaser": "A short reproductive-signalling peptide, studied in endocrinology.",
+      "whatItIs": "A 10-amino-acid fragment of kisspeptin, a hormone that acts on the brain to trigger release of gonadotropin-releasing hormone, which sits at the top of the reproductive hormone chain.",
+      "studiedFor": "Studied in reproductive endocrinology, including how it stimulates luteinizing hormone and follicle-stimulating hormone. The human work used timed infusions or injections under clinical supervision, not the schedules that circulate online.",
+      "howSold": "As a freeze-dried powder in vials, commonly 5 mg or 10 mg from peptide sellers and 1 mg from chemical catalogs, reconstituted with bacteriostatic water.",
+      "bottomLine": "Not FDA-approved for any use. Whether it is appropriate, legal, or safe for any person is a decision for that person and a licensed healthcare provider."
     }
   },
   "emails": {

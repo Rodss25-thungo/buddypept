@@ -476,6 +476,13 @@
       "howSold": "Como polvo en frascos (a menudo de 50 mg o 100 mg) para reconstitución, y en muchos productos tópicos para el cuidado de la piel.",
       "bottomLine": "El uso cosmético tópico es común; el uso inyectable está en etapa de investigación. Si es apropiado, legal o seguro para alguna persona es una decisión de ella con un profesional de la salud autorizado."
     },
+    "ahk-cu": {
+      "teaser": "Un péptido de cobre estudiado por su efecto en los folículos capilares.",
+      "whatItIs": "Un tripéptido sintético que se une al cobre (alanina, histidina, lisina), pariente cercano del GHK-Cu.",
+      "studiedFor": "Estudiado para el crecimiento del cabello. El trabajo principal es un estudio de laboratorio de 2007 con folículos capilares humanos aislados y células cultivadas. No hay ensayos en humanos establecidos.",
+      "howSold": "Como polvo liofilizado en viales, comúnmente de 50 mg o 100 mg en vendedores de péptidos, reconstituido con agua bacteriostática, y en algunos productos tópicos.",
+      "bottomLine": "La evidencia es temprana y de laboratorio. Si es apropiado, legal o seguro para una persona es una decisión de esa persona y de un profesional de la salud autorizado."
+    },
     "ipamorelin": {
       "teaser": "Un péptido estudiado por cómo el cuerpo libera hormona del crecimiento.",
       "whatItIs": "Un péptido sintético que envía señales a la hipófisis. Se clasifica como secretagogo de la hormona del crecimiento.",
@@ -587,6 +594,48 @@
       "studiedFor": "Examinado para la sensibilidad a la insulina, la regulación metabólica y la biología del ejercicio, sobre todo en trabajos con animales y de laboratorio. El único estudio en humanos publicado hasta la fecha usó administración intravenosa, mientras que casi todos los protocolos que circulan describen inyección subcutánea. Las cifras de dosificación que se citan ampliamente en internet son, por lo tanto, extrapoladas y no probadas.",
       "howSold": "Como polvo liofilizado en frascos, comúnmente de 5 mg o 10 mg, reconstituido con agua bacteriostática. Congelarlo y descongelarlo repetidamente lo degrada, así que la solución reconstituida se mantiene refrigerada en lugar de volver a congelarse.",
       "bottomLine": "No está aprobado por la FDA para ningún uso, y la evidencia en humanos es muy limitada. Si es apropiado, legal o seguro para alguna persona es una decisión de ella con un profesional de la salud autorizado."
+    },
+    "thymosin-beta-4": {
+      "teaser": "Una proteína natural, estudiada en la cicatrización de heridas.",
+      "whatItIs": "La forma completa de la timosina beta-4, una proteína de 43 aminoácidos presente en la mayoría de las células humanas, donde se une a la actina y participa en el movimiento y la reparación celular. Es un compuesto distinto del TB-500, un fragmento sintético corto, aunque los vendedores a veces usan ambos nombres como si fueran lo mismo.",
+      "studiedFor": "Estudiada en laboratorio y en animales para la cicatrización de heridas, la reparación del tejido cardíaco y la inflamación. Los ensayos en humanos han probado sobre todo formulaciones tópicas y oftálmicas, no inyecciones. La evidencia de la forma inyectada que se vende en internet es escasa.",
+      "howSold": "Como polvo liofilizado en frascos, comúnmente de 5 mg o 10 mg, reconstituido con agua bacteriostática. El certificado de análisis muestra si un frasco contiene la proteína completa o solo el fragmento.",
+      "bottomLine": "No está aprobada por la FDA para ningún uso. Si es apropiada, legal o segura para alguna persona es una decisión de ella con un profesional de la salud autorizado."
+    },
+    "snap-8": {
+      "teaser": "Un péptido cosmético usado en el cuidado de la piel, sin datos inyectables.",
+      "whatItIs": "Acetil octapéptido-3, un péptido sintético de ocho aminoácidos. Es una versión más larga del Argireline (acetil hexapéptido-8) y está diseñado para parecerse a una parte de una proteína llamada SNAP-25.",
+      "studiedFor": "Usado en cuidado tópico de la piel para las líneas de expresión. Los estudios de laboratorio analizan cómo interfiere con el complejo SNARE, un conjunto de proteínas que participan en la señal entre nervio y músculo. No hay estudios de inyección en humanos, y la evidencia cosmética es pequeña y en su mayoría reportada por los fabricantes.",
+      "howSold": "Sobre todo como ingrediente en cremas y sérums. Los proveedores de investigación también lo venden como polvo liofilizado, comúnmente de 5 mg o 10 mg.",
+      "bottomLine": "Un ingrediente cosmético, no un medicamento aprobado, sin datos inyectables en humanos. Si algún uso es apropiado, legal o seguro para una persona es una decisión de ella con un profesional de la salud autorizado."
+    },
+    "kpv": {
+      "teaser": "Un fragmento de tres aminoácidos de una hormona natural, estudiado en la inflamación.",
+      "whatItIs": "Un tripéptido formado por lisina, prolina y valina, a menudo escrito Lys-Pro-Val. Son los tres últimos aminoácidos de la alfa-MSH, una hormona que produce el cuerpo.",
+      "studiedFor": "Examinado en modelos de laboratorio y en animales de inflamación, sobre todo en el intestino y la piel, por cómo afecta la señalización inmunitaria. Los datos en humanos son mínimos, así que los protocolos que se ven en internet son extrapolados y no probados.",
+      "howSold": "Como polvo liofilizado en frascos, comúnmente de 5, 10 o 30 mg, reconstituido con agua bacteriostática. También se vende en cápsulas orales, que son un producto distinto.",
+      "bottomLine": "No está aprobado por la FDA para ningún uso, y la evidencia en humanos es muy limitada. Si es apropiado, legal o seguro para alguna persona es una decisión de ella con un profesional de la salud autorizado."
+    },
+    "ll-37": {
+      "teaser": "El único péptido catelicidina que producen los humanos, estudiado en la defensa inmunitaria.",
+      "whatItIs": "Un péptido de 37 aminoácidos, el único miembro de la familia de las catelicidinas que producen los humanos. Se corta de una proteína más grande y forma parte de la primera línea de defensa inmunitaria del cuerpo.",
+      "studiedFor": "Estudiado por su actividad antimicrobiana, la cicatrización de heridas y la señalización inmunitaria, sobre todo en laboratorio y en animales. Un pequeño ensayo en humanos probó una forma tópica en úlceras de la pierna. La evidencia del uso inyectado es escasa.",
+      "howSold": "Como polvo liofilizado en frascos, comúnmente de 2, 5 o 10 mg, reconstituido con agua bacteriostática.",
+      "bottomLine": "No está aprobado por la FDA para ningún uso, y la evidencia en humanos es muy limitada. Si es apropiado, legal o seguro para alguna persona es una decisión de ella con un profesional de la salud autorizado."
+    },
+    "vip": {
+      "teaser": "Un neuropéptido presente en el intestino, los pulmones y el cerebro.",
+      "whatItIs": "El péptido intestinal vasoactivo, una molécula de señalización de 28 aminoácidos que el cuerpo produce en el intestino, los pulmones, el cerebro y el sistema inmunitario. La forma sintética se llama aviptadil.",
+      "studiedFor": "Estudiado por sus efectos en los vasos sanguíneos, la función pulmonar, el movimiento intestinal y la señalización inmunitaria. El aviptadil se ha probado en ensayos clínicos para afecciones pulmonares y circulatorias. La evidencia de inyectar el polvo de investigación que se vende en internet es escasa.",
+      "howSold": "Los proveedores de investigación lo venden como polvo liofilizado, comúnmente de 5 mg o 10 mg, reconstituido con agua bacteriostática. Los catálogos químicos venden cantidades mucho menores, desde fracciones de miligramo hasta unos pocos miligramos, solo para uso de laboratorio.",
+      "bottomLine": "No está aprobado por la FDA tal como lo venden los proveedores de investigación, y la evidencia en humanos del polvo inyectado es limitada. Si es apropiado, legal o seguro para alguna persona es una decisión de ella con un profesional de la salud autorizado."
+    },
+    "kisspeptin-10": {
+      "teaser": "Un péptido corto de señalización reproductiva, estudiado en endocrinología.",
+      "whatItIs": "Un fragmento de 10 aminoácidos de la kisspeptina, una hormona que actúa sobre el cerebro para desencadenar la liberación de la hormona liberadora de gonadotropina, que está al inicio de la cadena de hormonas reproductivas.",
+      "studiedFor": "Estudiado en endocrinología reproductiva, incluido cómo estimula la hormona luteinizante y la hormona folículo estimulante. El trabajo en humanos usó infusiones o inyecciones programadas bajo supervisión clínica, no los esquemas que circulan en internet.",
+      "howSold": "Como polvo liofilizado en frascos, comúnmente de 5 mg o 10 mg en vendedores de péptidos y de 1 mg en catálogos químicos, reconstituido con agua bacteriostática.",
+      "bottomLine": "No está aprobado por la FDA para ningún uso. Si es apropiado, legal o seguro para alguna persona es una decisión de ella con un profesional de la salud autorizado."
     }
   },
   "emails": {

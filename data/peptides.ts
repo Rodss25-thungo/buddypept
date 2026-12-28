@@ -213,6 +213,28 @@ export const PEPTIDES: Peptide[] = [
     shortDescription:
       'A synthetic fragment of thymosin beta-4, a naturally occurring protein. Studied in preclinical models for tissue repair, wound healing, and inflammation modulation. Not approved for human use.',
   },
+  {
+    // The full-length 43-amino-acid protein, separate from the TB-500 fragment
+    // above. Several sellers sell the fragment under the thymosin beta-4 name,
+    // so the two stay distinct entries and the description says which is which.
+    slug: 'thymosin-beta-4',
+    name: 'Thymosin Beta-4',
+    aliases: ['TB4', 'Tβ4', 'Thymosin β4', 'Full-length thymosin beta-4'],
+    category: 'recovery',
+    legalStatus: 'research-chemical',
+    legalStatusLastUpdated: '2026-12-20',
+    // 5 and 10 mg are the sizes sellers list for the full-length protein; the
+    // recombinant 100 mcg to 1 mg vials are reagent-catalog sizes, left to hand
+    // entry. Dose and frequency are prefills matched to the TB-500 entry.
+    commonVialSizes: [5, 10],
+    vialUnit: 'mg',
+    typicalDose: 2,
+    typicalDoseUnit: 'mg',
+    typicalDosesPerWeek: 2,
+    dosingPattern: '2× weekly (subcutaneous) in commonly published protocols',
+    shortDescription:
+      'The full-length, 43-amino-acid form of thymosin beta-4, a protein found naturally in most human cells. Not the same compound as the shorter TB-500 fragment, though sellers sometimes use the names interchangeably. Studied for wound healing and tissue repair. Not approved for human use.',
+  },
 
   /*
    * Blends are calculated as one vial, not per component. The vial size is the
@@ -259,6 +281,44 @@ export const PEPTIDES: Peptide[] = [
     shortDescription:
       'GLOW with KPV added: BPC-157, TB-500, GHK-Cu and KPV, most often sold as an 80 mg vial (10 mg, 10 mg, 50 mg and 10 mg). Calculated as one vial of 80 mg total. Not approved for human use.',
   },
+  {
+    slug: 'kpv',
+    name: 'KPV',
+    aliases: ['Lys-Pro-Val', 'Lys-Pro-Val, alpha-MSH fragment 11-13', 'α-MSH(11-13)'],
+    category: 'recovery',
+    legalStatus: 'research-chemical',
+    legalStatusLastUpdated: '2026-12-20',
+    // 10 mg is the size nearly every seller lists; 5 and 30 mg are carried by
+    // several. 4 and 20 mg exist at one or two sellers and stay hand entry.
+    // Dose is a prefill; there is no human dosing standard to cite.
+    commonVialSizes: [5, 10, 30],
+    vialUnit: 'mg',
+    typicalDose: 500,
+    typicalDoseUnit: 'mcg',
+    typicalDosesPerWeek: 7,
+    dosingPattern: '1× daily (subcutaneous) in commonly published protocols',
+    shortDescription:
+      'A three-amino-acid fragment (lysine, proline, valine) of alpha-MSH, a naturally occurring hormone. Studied in laboratory and animal models of inflammation, mostly in the gut and skin. Human data is minimal. Not approved for human use.',
+  },
+  {
+    slug: 'll-37',
+    name: 'LL-37',
+    aliases: ['Human cathelicidin peptide LL-37', 'cathelicidin LL-37', 'Cathelicidin'],
+    category: 'recovery',
+    legalStatus: 'research-chemical',
+    legalStatusLastUpdated: '2026-12-20',
+    // 5 mg is the most common retail size and 10 mg the next; 2 mg shows up at
+    // a few. Reagent catalogs sell 0.1 to 1 mg, left to hand entry. Dose is a
+    // prefill; published human work used a topical formulation.
+    commonVialSizes: [2, 5, 10],
+    vialUnit: 'mg',
+    typicalDose: 100,
+    typicalDoseUnit: 'mcg',
+    typicalDosesPerWeek: 7,
+    dosingPattern: '1× daily (subcutaneous) in commonly published protocols',
+    shortDescription:
+      'The only cathelicidin-family peptide made by humans, a 37-amino-acid part of the innate immune system. Studied for antimicrobial activity, wound healing, and immune signalling. Human trials used topical forms. Not approved for human use.',
+  },
 
   // ───────── Aesthetic ─────────
   {
@@ -278,6 +338,43 @@ export const PEPTIDES: Peptide[] = [
     dosingPattern: '1× daily (subcutaneous or topical)',
     shortDescription:
       'A copper-binding tripeptide naturally present in human plasma at declining levels with age. Studied for skin remodeling, hair, and wound healing. Common in topical cosmetics and as an injectable in research contexts.',
+  },
+  {
+    slug: 'ahk-cu',
+    name: 'AHK-Cu',
+    aliases: ['Copper tripeptide-3', 'AHK-Copper', 'AHK Cu'],
+    category: 'aesthetic',
+    legalStatus: 'research-chemical',
+    legalStatusLastUpdated: '2026-12-28',
+    // 50 and 100 mg are the sizes sellers list. The dose is a prefill matched
+    // to the GHK-Cu entry: there is no published human dosing for AHK-Cu.
+    commonVialSizes: [50, 100],
+    vialUnit: 'mg',
+    typicalDose: 2,
+    typicalDoseUnit: 'mg',
+    typicalDosesPerWeek: 7,
+    dosingPattern: '1× daily (topical or subcutaneous)',
+    shortDescription:
+      'A synthetic copper-binding tripeptide, a close relative of GHK-Cu. Studied for hair follicle growth in laboratory work. Not approved for human use.',
+  },
+  {
+    slug: 'snap-8',
+    name: 'SNAP-8',
+    aliases: ['Acetyl octapeptide-3', 'Acetyl octapeptide', 'SNAP8'],
+    category: 'aesthetic',
+    legalStatus: 'research-chemical',
+    legalStatusLastUpdated: '2026-12-20',
+    // 5 and 10 mg are the only sizes sellers list. SNAP-8 is a topical cosmetic
+    // ingredient with no injectable human data, so the dose is a plain prefill
+    // for the arithmetic and not a protocol.
+    commonVialSizes: [5, 10],
+    vialUnit: 'mg',
+    typicalDose: 1,
+    typicalDoseUnit: 'mg',
+    typicalDosesPerWeek: 7,
+    dosingPattern: 'No established injectable dosing; used topically in cosmetic formulations',
+    shortDescription:
+      'An eight-amino-acid synthetic peptide (acetyl octapeptide-3), an extension of the cosmetic peptide Argireline. Used in topical skincare and studied in vitro for how it interferes with the SNARE protein complex. No injectable human data. Not approved as a drug.',
   },
 
   // ───────── Growth hormone secretagogues ─────────
@@ -510,6 +607,46 @@ export const PEPTIDES: Peptide[] = [
     dosingPattern: 'As needed, up to 1 dose per 24 hours (subcutaneous)',
     shortDescription:
       'A melanocortin receptor agonist. Marketed in the US under the brand name Vyleesi (FDA-approved for hypoactive sexual desire disorder in premenopausal women). Used off-label by other populations.',
+  },
+
+  // ───────── Neuropeptides & hormones ─────────
+  {
+    slug: 'vip',
+    name: 'VIP',
+    aliases: ['Vasoactive intestinal peptide', 'VIP-28', 'Aviptadil'],
+    category: 'other',
+    legalStatus: 'research-chemical',
+    legalStatusLastUpdated: '2026-12-20',
+    // Sources disagree. Reagent catalogs (Sigma, Thermo) list 0.25 to 2.5 mg;
+    // peptide sellers list 5 and 10 mg. The picker follows the sellers, and the
+    // catalog sizes stay hand entry. Dose is a prefill, not a protocol.
+    commonVialSizes: [5, 10],
+    vialUnit: 'mg',
+    typicalDose: 50,
+    typicalDoseUnit: 'mcg',
+    typicalDosesPerWeek: 7,
+    dosingPattern: '1× daily (subcutaneous) in commonly published protocols',
+    shortDescription:
+      'A 28-amino-acid neuropeptide found in the gut, lungs, brain and immune system. Its synthetic form is called aviptadil. Studied for circulation, lung and immune function. Not approved for human use as sold by research suppliers.',
+  },
+  {
+    slug: 'kisspeptin-10',
+    name: 'Kisspeptin-10',
+    aliases: ['Kisspeptin', 'KP-10', 'Metastin(45-54)', 'Kisspetin-10'],
+    category: 'other',
+    legalStatus: 'research-chemical',
+    legalStatusLastUpdated: '2026-12-20',
+    // 5 and 10 mg are the peptide-seller sizes. Reagent catalogs sell 1 mg,
+    // left to hand entry. Dose is a prefill; published human work used timed
+    // infusions, not a fixed injection schedule.
+    commonVialSizes: [5, 10],
+    vialUnit: 'mg',
+    typicalDose: 200,
+    typicalDoseUnit: 'mcg',
+    typicalDosesPerWeek: 3,
+    dosingPattern: 'Varies; commonly published protocols run a few times per week (subcutaneous)',
+    shortDescription:
+      'A 10-amino-acid fragment of kisspeptin, a hormone that signals the brain to release gonadotropin-releasing hormone. Studied in reproductive endocrinology. Not approved for human use.',
   },
 
   // ───────── Measured in international units (IU) ─────────
