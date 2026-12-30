@@ -2,8 +2,9 @@ import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import { use } from 'react';
 import { Link } from '@/i18n/navigation';
-import { Buddy } from '@/components/buddy';
 import { CommunityCTA } from '@/components/community-cta';
+import { HeroExample } from '@/components/hero-example';
+import { MoleculeWatermark } from '@/components/molecule-watermark';
 import { Prose } from '@/components/prose';
 import { pageAlternates } from '@/lib/seo';
 import type { Metadata } from 'next';
@@ -41,32 +42,36 @@ export default function HomePage({
     <div className="flex min-h-full flex-1 flex-col">
       <main className="flex-1">
         {/* ───── Hero ───── */}
-        <section className="border-b border-zinc-200/70 bg-gradient-to-b from-brand-50 to-background dark:border-zinc-800 dark:from-brand-950/30 dark:to-background">
-          <div className="mx-auto max-w-3xl px-4 pt-14 pb-14 text-center sm:pt-20 sm:pb-20">
-          <Buddy variant="hug" className="mx-auto mb-6 h-24 w-auto drop-shadow-sm" />
-          <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-            {t('heroTitle')}
-          </h1>
-          <Prose
-            text={t('heroBody')}
-            className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400"
-          />
-          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
-            <Link data-track="home_hero_calculator"
-              href="/calculator"
-              className="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-6 py-3 text-base font-semibold text-white shadow-sm transition hover:bg-brand-700"
-            >
-              {t('openCalculator')}
-              <span aria-hidden>→</span>
-            </Link>
-            <Link data-track="home_hero_learn"
-              href="/learn"
-              className="inline-flex items-center gap-2 rounded-lg border border-brand-600 px-6 py-3 text-base font-semibold text-brand-700 transition hover:bg-brand-50 dark:text-brand-400 dark:hover:bg-brand-950/40"
-            >
-              {t('learnPeptides')}
-              <span aria-hidden>→</span>
-            </Link>
-          </div>
+        <section className="relative isolate overflow-hidden border-b border-zinc-200/70 bg-gradient-to-b from-brand-50 to-background dark:border-zinc-800 dark:from-brand-950/30 dark:to-background">
+          <MoleculeWatermark className="-left-24 -top-8 h-60 w-60 md:-left-16 md:top-5 md:h-[26rem] md:w-[26rem]" />
+          <MoleculeWatermark className="-bottom-14 -right-28 h-64 w-64 rotate-180 md:-right-16 md:h-[28rem] md:w-[28rem]" />
+          <div className="mx-auto grid max-w-5xl items-center gap-16 px-4 py-12 md:grid-cols-2 md:gap-8 md:py-20">
+            <div>
+              <h1 className="text-balance text-4xl font-bold tracking-tight lg:text-5xl">
+                {t('heroTitle')}
+              </h1>
+              <Prose
+                text={t('heroBody')}
+                className="mt-5 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400"
+              />
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+                <Link data-track="home_hero_calculator"
+                  href="/calculator"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-brand-700 bg-brand-700 px-6 py-3 text-base font-semibold text-white shadow-sm transition hover:bg-brand-800"
+                >
+                  {t('openCalculator')}
+                  <span aria-hidden>→</span>
+                </Link>
+                <Link data-track="home_hero_learn"
+                  href="/learn"
+                  className="inline-flex items-center justify-center gap-2 rounded-xl border border-brand-600 bg-background px-6 py-3 text-base font-semibold text-brand-700 transition hover:bg-brand-50 dark:text-brand-400 dark:hover:bg-brand-950/40"
+                >
+                  {t('learnPeptides')}
+                  <span aria-hidden>→</span>
+                </Link>
+              </div>
+            </div>
+            <HeroExample />
           </div>
         </section>
 
@@ -84,7 +89,9 @@ export default function HomePage({
         </section>
 
         {/* ───── What it is ───── */}
-        <section className="mx-auto max-w-2xl px-4 py-12 sm:py-16">
+        <section className="relative isolate overflow-hidden">
+          <MoleculeWatermark className="-right-28 -top-12 h-72 w-72 md:-right-16 md:h-[26rem] md:w-[26rem]" />
+          <div className="mx-auto max-w-2xl px-4 py-12 sm:py-16">
           <h2 className="text-2xl font-semibold tracking-tight">
             {t('whatTitle')}
           </h2>
@@ -92,9 +99,10 @@ export default function HomePage({
             text={t('whatBody')}
             className="mt-4 text-base leading-relaxed text-zinc-700 dark:text-zinc-300"
           />
-          <p className="mt-6 text-lg font-semibold italic text-brand-700 dark:text-brand-400">
+          <p className="mt-6 border-l-4 border-amber-500 pl-3.5 text-lg font-semibold italic text-brand-700 dark:text-brand-400">
             {t('trueline')}
           </p>
+          </div>
         </section>
 
         {/* ───── How it works ───── */}
