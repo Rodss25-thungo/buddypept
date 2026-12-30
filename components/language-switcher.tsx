@@ -45,7 +45,7 @@ export function LanguageSwitcher() {
             );
           });
         }}
-        className="cursor-pointer rounded-lg border border-zinc-300 bg-transparent py-1.5 w-[7rem] pl-1.5 pr-0 sm:w-auto sm:pl-2.5 sm:pr-7 text-sm font-medium text-zinc-700 transition hover:border-zinc-400 disabled:opacity-50 dark:border-zinc-700 dark:text-zinc-300 dark:hover:border-zinc-600"
+        className="cursor-pointer rounded-lg border border-zinc-300 bg-transparent py-1.5 w-[7rem] max-[359px]:w-[6.25rem] max-[359px]:pl-1 pl-1.5 pr-0 sm:w-auto sm:pl-2.5 sm:pr-7 text-sm font-medium text-zinc-700 transition hover:border-zinc-400 disabled:opacity-50 dark:border-zinc-700 dark:text-zinc-300 dark:hover:border-zinc-600"
       >
         {liveLocales.map((l) => (
           <option key={l} value={l}>
