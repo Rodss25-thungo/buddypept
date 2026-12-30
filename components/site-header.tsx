@@ -15,16 +15,16 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-10 border-b border-zinc-200 bg-background/90 backdrop-blur dark:border-zinc-800">
-      <div className="mx-auto flex max-w-3xl [body:has([data-wide-page])_&]:max-w-6xl items-center justify-between px-4 py-3">
+      <div className="mx-auto flex max-w-3xl [body:has([data-wide-page])_&]:max-w-6xl items-center justify-between px-3 py-3 sm:px-4">
         <Link href="/" className="flex items-center gap-2">
           <LogoMark className="h-7 w-7" />
-          <Wordmark className="text-lg" />
+          <Wordmark className="text-base sm:text-lg" />
         </Link>
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-1.5 sm:gap-2">
           <LanguageSwitcher />
           <Link data-track="header_calculator"
             href="/calculator"
-            className="rounded-lg bg-brand-600 px-3.5 py-1.5 text-sm font-semibold text-white transition hover:bg-brand-700"
+            className="rounded-lg bg-brand-600 px-2.5 py-1.5 text-sm sm:px-3.5 font-semibold text-white transition hover:bg-brand-700"
           >
             {t('calculator')}
           </Link>
