@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:01,961
+IU is not milligrams.
+
+2
+00:00:01,911 --> 00:00:03,826
+A milligram measures weight.
+
+3
+00:00:03,826 --> 00:00:07,224
+An International Unit measures biological activity.
+
+4
+00:00:07,224 --> 00:00:10,883
+It is set against a reference sample, one substance at a time.
+
+5
+00:00:10,883 --> 00:00:14,229
+So there is no single conversion from IU to milligrams.
+
+6
+00:00:14,229 --> 00:00:19,034
+And the units on a U-100 scale are something else again: they mark volume.
+
+7
+00:00:19,034 --> 00:00:21,091
+Check which unit is in front of you.
+
+8
+00:00:21,091 --> 00:00:22,589
+Follow us for more.
+

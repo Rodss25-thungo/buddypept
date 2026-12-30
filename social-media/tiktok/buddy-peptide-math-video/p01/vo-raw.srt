@@ -1,0 +1,48 @@
+1
+00:00:00,100 --> 00:00:03,055
+A mouse study is a question, not an answer.
+
+2
+00:00:03,005 --> 00:00:08,175
+Researchers followed seventy-six highly cited animal studies from leading journals.
+
+3
+00:00:08,175 --> 00:00:10,727
+Every one reported a positive result.
+
+4
+00:00:10,727 --> 00:00:12,732
+They then checked what happened in people.
+
+5
+00:00:12,732 --> 00:00:15,961
+Twenty-eight were confirmed in human randomized trials.
+
+6
+00:00:15,961 --> 00:00:17,823
+That is thirty-seven percent.
+
+7
+00:00:17,823 --> 00:00:19,659
+Fourteen were contradicted.
+
+8
+00:00:19,659 --> 00:00:23,005
+And thirty-four had never been tested in people at all.
+
+9
+00:00:23,005 --> 00:00:24,607
+One feature stood out.
+
+10
+00:00:24,607 --> 00:00:28,578
+Studies that tested more than one amount were more likely to carry over.
+
+11
+00:00:28,578 --> 00:00:32,406
+The authors advise caution when moving animal findings to people.
+
+12
+00:00:32,406 --> 00:00:33,904
+Follow us for more.
+

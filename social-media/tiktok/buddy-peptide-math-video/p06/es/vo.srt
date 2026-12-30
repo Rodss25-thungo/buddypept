@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:04,138
+La vida media es un reloj, no una cuenta regresiva.
+
+2
+00:00:04,088 --> 00:00:08,346
+Es el tiempo que tarda una concentración en bajar a la mitad.
+
+3
+00:00:08,346 --> 00:00:11,888
+Después de una vida media, queda la mitad.
+
+4
+00:00:11,888 --> 00:00:14,583
+Después de dos, un cuarto.
+
+5
+00:00:14,583 --> 00:00:17,434
+Después de tres, un octavo.
+
+6
+00:00:17,434 --> 00:00:20,585
+Describe qué tan rápido baja un nivel.
+
+7
+00:00:20,585 --> 00:00:23,111
+No es un horario para nadie.
+
+8
+00:00:23,111 --> 00:00:27,395
+Las preguntas sobre los tiempos son para un profesional clínico.
+
+9
+00:00:27,395 --> 00:00:29,557
+Síguenos para más.
+

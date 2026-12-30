@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:03,188
+Una calculadora hace la aritmética.
+
+2
+00:00:03,138 --> 00:00:05,859
+No puede decidir nada por ti.
+
+3
+00:00:05,859 --> 00:00:12,070
+Dale una cantidad de polvo y una cantidad de líquido, y te devuelve una concentración.
+
+4
+00:00:12,070 --> 00:00:16,328
+Dale una cantidad objetivo, y te devuelve un volumen.
+
+5
+00:00:16,328 --> 00:00:19,257
+Eso es todo: matemáticas.
+
+6
+00:00:19,257 --> 00:00:24,023
+Lo que significan los números le corresponde a un profesional de la salud.
+
+7
+00:00:24,023 --> 00:00:26,679
+Las matemáticas no mienten.
+
+8
+00:00:26,679 --> 00:00:28,841
+Síguenos para más.
+

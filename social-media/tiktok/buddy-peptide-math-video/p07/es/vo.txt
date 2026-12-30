@@ -1,0 +1,1 @@
+Una calculadora hace la aritmética. No puede decidir nada por ti. Dale una cantidad de polvo y una cantidad de líquido, y te devuelve una concentración. Dale una cantidad objetivo, y te devuelve un volumen. Eso es todo: matemáticas. Lo que significan los números le corresponde a un profesional de la salud. Las matemáticas no mienten. Síguenos para más.

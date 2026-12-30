@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:02,391
+A calculator does the arithmetic.
+
+2
+00:00:02,341 --> 00:00:04,490
+It cannot decide anything for you.
+
+3
+00:00:04,490 --> 00:00:09,294
+Give it an amount of powder and an amount of liquid, and it returns a concentration.
+
+4
+00:00:09,294 --> 00:00:12,302
+Give it a target amount, and it returns a volume.
+
+5
+00:00:12,302 --> 00:00:14,268
+That is all it is: math.
+
+6
+00:00:14,268 --> 00:00:17,471
+What the numbers mean belongs to a healthcare professional.
+
+7
+00:00:17,471 --> 00:00:18,943
+The math doesn't lie.
+
+8
+00:00:18,943 --> 00:00:20,440
+Follow us for more.
+

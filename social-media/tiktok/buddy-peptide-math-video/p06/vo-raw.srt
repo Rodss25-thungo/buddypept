@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:02,769
+Half-life is a clock, not a countdown.
+
+2
+00:00:02,719 --> 00:00:05,675
+It is the time for a concentration to fall to half.
+
+3
+00:00:05,675 --> 00:00:08,305
+After one half-life, half is left.
+
+4
+00:00:08,305 --> 00:00:10,297
+After two, a quarter.
+
+5
+00:00:10,297 --> 00:00:12,276
+After three, an eighth.
+
+6
+00:00:12,276 --> 00:00:14,815
+It describes how fast a level falls.
+
+7
+00:00:14,815 --> 00:00:16,833
+It is not a schedule for anyone.
+
+8
+00:00:16,833 --> 00:00:19,451
+Questions about timing belong with a clinician.
+
+9
+00:00:19,451 --> 00:00:20,948
+Follow us for more.
+

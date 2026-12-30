@@ -1,0 +1,48 @@
+1
+00:00:00,100 --> 00:00:04,398
+Un estudio en ratones es una pregunta, no una respuesta.
+
+2
+00:00:04,348 --> 00:00:11,080
+Investigadores siguieron setenta y seis estudios en animales muy citados, de revistas líderes.
+
+3
+00:00:11,080 --> 00:00:14,348
+Todos reportaron un resultado positivo.
+
+4
+00:00:14,348 --> 00:00:17,447
+Luego revisaron qué pasó en personas.
+
+5
+00:00:17,447 --> 00:00:22,018
+Veintiocho se confirmaron en ensayos aleatorizados en humanos.
+
+6
+00:00:22,018 --> 00:00:24,986
+Eso es el treinta y siete por ciento.
+
+7
+00:00:24,986 --> 00:00:27,617
+Catorce fueron contradichos.
+
+8
+00:00:27,617 --> 00:00:31,510
+Y treinta y cuatro nunca se habían probado en personas.
+
+9
+00:00:31,510 --> 00:00:33,763
+Un detalle sobresalió.
+
+10
+00:00:33,763 --> 00:00:39,414
+Los estudios que probaron más de una cantidad tuvieron más probabilidad de repetirse.
+
+11
+00:00:39,414 --> 00:00:44,518
+Los autores recomiendan cautela al pasar hallazgos de animales a personas.
+
+12
+00:00:44,518 --> 00:00:46,679
+Síguenos para más.
+

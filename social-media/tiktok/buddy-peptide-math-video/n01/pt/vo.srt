@@ -1,0 +1,32 @@
+1
+00:00:00,100 --> 00:00:01,612
+UI não é miligrama.
+
+2
+00:00:01,562 --> 00:00:03,262
+Um miligrama mede massa.
+
+3
+00:00:03,262 --> 00:00:06,687
+Uma Unidade Internacional mede atividade biológica.
+
+4
+00:00:06,687 --> 00:00:11,412
+Ela é definida em relação a uma amostra de referência, uma substância por vez.
+
+5
+00:00:11,412 --> 00:00:15,137
+Por isso não existe uma conversão única de UI para miligramas.
+
+6
+00:00:15,137 --> 00:00:19,462
+E as unidades de uma escala U-100 são outra coisa: marcam volume.
+
+7
+00:00:19,462 --> 00:00:22,012
+Confira qual unidade está na sua frente.
+
+8
+00:00:22,012 --> 00:00:24,137
+Siga-nos para mais.
+

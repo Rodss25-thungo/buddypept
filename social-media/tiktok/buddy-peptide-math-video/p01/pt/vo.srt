@@ -1,0 +1,48 @@
+1
+00:00:00,100 --> 00:00:03,675
+Um estudo em camundongos é uma pergunta, não uma resposta.
+
+2
+00:00:03,625 --> 00:00:09,737
+Pesquisadores acompanharam setenta e seis estudos em animais muito citados, de revistas importantes.
+
+3
+00:00:09,737 --> 00:00:12,287
+Todos relataram um resultado positivo.
+
+4
+00:00:12,287 --> 00:00:15,137
+Depois verificaram o que aconteceu em pessoas.
+
+5
+00:00:15,137 --> 00:00:19,175
+Vinte e oito foram confirmados em ensaios randomizados em humanos.
+
+6
+00:00:19,175 --> 00:00:21,062
+Isso é trinta e sete por cento.
+
+7
+00:00:21,062 --> 00:00:23,062
+Catorze foram contrariados.
+
+8
+00:00:23,062 --> 00:00:26,500
+E trinta e quatro nunca tinham sido testados em pessoas.
+
+9
+00:00:26,500 --> 00:00:28,250
+Um detalhe chamou atenção.
+
+10
+00:00:28,250 --> 00:00:32,712
+Os estudos que testaram mais de uma quantidade tiveram mais chance de se repetir.
+
+11
+00:00:32,712 --> 00:00:37,087
+Os autores recomendam cautela ao levar achados de animais para pessoas.
+
+12
+00:00:37,087 --> 00:00:39,612
+Siga a gente para ver mais.
+

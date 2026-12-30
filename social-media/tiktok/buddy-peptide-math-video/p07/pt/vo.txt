@@ -1,0 +1,1 @@
+Uma calculadora faz a aritmética. Ela não pode decidir nada por você. Informe uma quantidade de pó e uma quantidade de líquido, e ela devolve uma concentração. Informe uma quantidade desejada, e ela devolve um volume. É só isso: matemática. O que os números significam cabe a um profissional de saúde. A matemática não mente. Siga a gente para ver mais.

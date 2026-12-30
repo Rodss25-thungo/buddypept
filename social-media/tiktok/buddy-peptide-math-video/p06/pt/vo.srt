@@ -1,0 +1,36 @@
+1
+00:00:00,100 --> 00:00:03,450
+A meia-vida é um relógio, não uma contagem regressiva.
+
+2
+00:00:03,400 --> 00:00:06,412
+É o tempo para uma concentração cair pela metade.
+
+3
+00:00:06,412 --> 00:00:09,125
+Depois de uma meia-vida, resta a metade.
+
+4
+00:00:09,125 --> 00:00:11,037
+Depois de duas, um quarto.
+
+5
+00:00:11,037 --> 00:00:13,050
+Depois de três, um oitavo.
+
+6
+00:00:13,050 --> 00:00:15,937
+Ela descreve a velocidade com que um nível cai.
+
+7
+00:00:15,937 --> 00:00:17,937
+Não é um cronograma para ninguém.
+
+8
+00:00:17,937 --> 00:00:21,200
+Perguntas sobre horários são para um profissional de saúde.
+
+9
+00:00:21,200 --> 00:00:23,725
+Siga a gente para ver mais.
+

@@ -1,0 +1,40 @@
+1
+00:00:00,100 --> 00:00:03,695
+Antes de creerlo, revisa tres lugares.
+
+2
+00:00:03,645 --> 00:00:05,820
+Primero, PubMed.
+
+3
+00:00:05,820 --> 00:00:11,822
+Es el índice de estudios publicados de la Biblioteca Nacional de Medicina de Estados Unidos.
+
+4
+00:00:11,822 --> 00:00:16,419
+Busca la afirmación y mira qué se estudió en realidad, y en quién.
+
+5
+00:00:16,419 --> 00:00:19,843
+Segundo, ClinicalTrials punto gov.
+
+6
+00:00:19,843 --> 00:00:23,138
+Ahí aparecen los estudios registrados.
+
+7
+00:00:23,138 --> 00:00:25,468
+Tercero, DailyMed.
+
+8
+00:00:25,468 --> 00:00:31,445
+Reúne las etiquetas oficiales presentadas ante la FDA para productos aprobados.
+
+9
+00:00:31,445 --> 00:00:36,992
+Si una afirmación no aparece en ninguno de los tres, pregunta de dónde salió.
+
+10
+00:00:36,992 --> 00:00:39,153
+Síguenos para más.
+

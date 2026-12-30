@@ -1,0 +1,1 @@
+﻿A calculator does the arithmetic. It cannot decide anything for you. Give it an amount of powder and an amount of liquid, and it returns a concentration. Give it a target amount, and it returns a volume. That is all it is: math. What the numbers mean belongs to a healthcare professional. The math doesn't lie. Follow us for more.
