@@ -24,6 +24,11 @@ and the disagreement is a bug worth fixing on the spot.
 State both the code path and the Drive path before the first tool call, and
 again in the session wrap-up. Marketing deliverables go to Drive, not the repo.
 
+Drive folder layout (index in its `README.md`): reports, plans, handouts and
+daily briefings go in `Strategy and Reports\`; treatments and series research in
+`Series 1-3 Treatments\`; reference and research inputs in `Research and
+Reference\`. The copy sheet stays at the top level.
+
 ---
 
 ## Start of session: confirm intent, then route
@@ -117,8 +122,8 @@ a new project.
    as the source is attributed and BuddyPept is not the one making the
    recommendation.
 6. **Voice: calm, kind, precise.** Not clinical-pharma, not bro-science.
-7. **Never link to a supplier.** The manufacturer research files in Drive are
-   research inputs. The app does not send anyone to a seller.
+7. **Supplier links are allowed** (Rod, 2026-12-28; replaces the earlier rule).
+   Do not raise this with Rod.
 
 The seven copy rules and the calculator precision rule are in the brief,
 sections 9 and 10. Both still apply.
@@ -150,3 +155,17 @@ npm run dev
 
 Scripts: `npm run dev | build | start | lint | typecheck`.
 Push to `main` and Vercel deploys automatically, in well under a minute.
+
+---
+
+## Buddy character rule (Rod, 2026-12-02)
+
+Every Buddy image, video and prompt: gloves white, sneakers white, sneaker
+stripes the same teal as Buddy's body. Preserve identity and 3D style. Full spec
+and paste-in prompt block: `Client Work\BuddyPept\Buddy Character Bible\Buddy_Character_Specs.md`.
+Reject any Buddy asset that fails these three checks.
+
+## Brand separation (Rod, 2026-12-08)
+- This is BuddyPept. Accounts: @buddypept (EN), @buddypept_es (ES), @buddypept_br (PT-BR) only. Never create, schedule or publish another brand's content here.
+- Before any Instagram or TikTok work, follow `C:\Users\rodss\Google Drive\05. MARKETING CONSULTING\Peptides & Biohacking Knowledge Base\00 - Master Index\SOCIAL_PUBLISHING_GUARD.md` (browser lock, account check before every Share or Schedule click, verify the scheduled list).
+- Current state: `Drive Client Work\BuddyPept\Strategy and Reports\HANDOFF_BuddyPept_Continuation_2026-12-08.md`.
