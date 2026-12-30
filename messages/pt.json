@@ -176,6 +176,20 @@
     }
   },
   "learn": {
+    "searchLabel": "Buscar peptídeos",
+    "searchPlaceholder": "Busque entre {count} peptídeos ou por marca",
+    "showAll": "Ver todos os peptídeos",
+    "noMatch": "Nenhum resultado. Peça pela calculadora.",
+    "allChip": "Todos {count}",
+    "categories": {
+      "glp-1": "GLP-1 e metabolismo",
+      "growth-hormone": "Hormônio do crescimento",
+      "recovery": "Recuperação e reparo",
+      "aesthetic": "Pele e cabelo",
+      "longevity": "Longevidade",
+      "libido": "Libido",
+      "other": "Outros"
+    },
     "ebookButton": "eBook de pesquisa: {name}",
     "biohackingButton": "Biohacking: {name}",
     "title": "Aprenda sobre peptídeos",

@@ -28,7 +28,7 @@ export function SiteFooter() {
 
   return (
     <footer className="border-t border-zinc-200 dark:border-zinc-800">
-      <div className="mx-auto max-w-2xl px-4 py-8">
+      <div className="mx-auto max-w-2xl px-4 py-8 [body:has([data-wide-page])_&]:max-w-6xl">
         <Prose
           text={t('disclaimer')}
           className="text-xs leading-relaxed text-zinc-500"

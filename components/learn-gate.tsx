@@ -85,7 +85,7 @@ export function LearnGate({
 
   if (status === 'sent') {
     return (
-      <div className="rounded-2xl border border-brand-200 bg-brand-50 p-5 text-center shadow-sm dark:border-brand-900 dark:bg-brand-950/30 sm:p-6">
+      <div className="mx-auto max-w-2xl rounded-2xl border border-brand-200 bg-brand-50 p-5 text-center shadow-sm dark:border-brand-900 dark:bg-brand-950/30 sm:p-6">
         <p className="text-3xl" aria-hidden>
           📬
         </p>
@@ -105,7 +105,7 @@ export function LearnGate({
     <form
       onSubmit={handleSubmit}
       onFocus={onFormFocus}
-      className="rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm dark:border-zinc-800 dark:bg-zinc-900 sm:p-6"
+      className="mx-auto max-w-2xl rounded-2xl border border-zinc-200 bg-white p-5 shadow-sm dark:border-zinc-800 dark:bg-zinc-900 sm:p-6"
     >
       <h2 className="text-lg font-semibold">{t('title')}</h2>
       <p className="mt-1 text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">

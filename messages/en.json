@@ -176,6 +176,20 @@
     }
   },
   "learn": {
+    "searchLabel": "Search peptides",
+    "searchPlaceholder": "Search {count} peptides or a brand name",
+    "showAll": "Show all peptides",
+    "noMatch": "No match yet. Request it from the calculator.",
+    "allChip": "All {count}",
+    "categories": {
+      "glp-1": "GLP-1 and metabolic",
+      "growth-hormone": "Growth hormone",
+      "recovery": "Recovery and repair",
+      "aesthetic": "Skin and hair",
+      "longevity": "Longevity",
+      "libido": "Libido",
+      "other": "Other"
+    },
     "ebookButton": "{name} research eBook",
     "biohackingButton": "{name} biohacking",
     "title": "Learn about peptides",
