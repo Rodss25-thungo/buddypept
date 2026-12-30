@@ -51,12 +51,19 @@ export default function HomePage({
             text={t('heroBody')}
             className="mx-auto mt-5 max-w-xl text-lg leading-relaxed text-zinc-600 dark:text-zinc-400"
           />
-          <div className="mt-8">
+          <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link data-track="home_hero_calculator"
               href="/calculator"
               className="inline-flex items-center gap-2 rounded-lg bg-brand-600 px-6 py-3 text-base font-semibold text-white shadow-sm transition hover:bg-brand-700"
             >
               {t('openCalculator')}
+              <span aria-hidden>→</span>
+            </Link>
+            <Link data-track="home_hero_learn"
+              href="/learn"
+              className="inline-flex items-center gap-2 rounded-lg border border-brand-600 px-6 py-3 text-base font-semibold text-brand-700 transition hover:bg-brand-50 dark:text-brand-400 dark:hover:bg-brand-950/40"
+            >
+              {t('learnPeptides')}
               <span aria-hidden>→</span>
             </Link>
           </div>
