@@ -176,6 +176,8 @@
     }
   },
   "learn": {
+    "ebookButton": "{name} research eBook",
+    "biohackingButton": "{name} biohacking",
     "title": "Learn about peptides",
     "intro": "Plain-English, factual summaries: what each peptide is, what it has been studied for, how it is sold, and its legal status. Education only, never medical advice, and never a recommendation to use anything.",
     "mathTitle": "The dosing math",

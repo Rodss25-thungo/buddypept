@@ -176,6 +176,8 @@
     }
   },
   "learn": {
+    "ebookButton": "eBook de pesquisa: {name}",
+    "biohackingButton": "Biohacking: {name}",
     "title": "Aprenda sobre peptídeos",
     "intro": "Informações claras e objetivas sobre cada peptídeo: o que é, para que tem sido estudado, como é comercializado e qual sua situação legal. Conteúdo exclusivamente educativo, sem orientação médica ou recomendação de uso.",
     "mathTitle": "O cálculo de dosagem",

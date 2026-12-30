@@ -5,6 +5,7 @@ import { getTranslations, setRequestLocale, getFormatter } from 'next-intl/serve
 import { Link } from '@/i18n/navigation';
 import { getPeptideBySlug } from '@/data/peptides';
 import { LEARN_SLUGS, EDUCATION_FIELDS, isLearnSlug } from '@/data/peptide-education';
+import { CompoundButtons } from '@/components/compound-buttons';
 import { LearnGate } from '@/components/learn-gate';
 import { routing } from '@/i18n/routing';
 
@@ -72,6 +73,7 @@ export default async function LearnEntryPage({
       <p className="mt-4 text-base leading-relaxed text-zinc-700 dark:text-zinc-300">
         {edu('teaser')}
       </p>
+      <CompoundButtons slug={slug} name={peptide.name} />
 
       <div className="mt-8">
         <LearnGate source={peptide.name}>

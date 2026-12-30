@@ -6,6 +6,7 @@ import { use } from 'react';
 import { Link } from '@/i18n/navigation';
 import { getPeptideBySlug } from '@/data/peptides';
 import { LEARN_SLUGS } from '@/data/peptide-education';
+import { CompoundButtons } from '@/components/compound-buttons';
 import { LearnGate } from '@/components/learn-gate';
 
 export async function generateMetadata({
@@ -67,6 +68,7 @@ export default function LearnIndexPage({
                     →
                   </span>
                 </Link>
+                <CompoundButtons slug={slug} name={peptide!.name} />
               </li>
             ))}
           </ul>

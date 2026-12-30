@@ -176,6 +176,8 @@
     }
   },
   "learn": {
+    "ebookButton": "eBook de investigación: {name}",
+    "biohackingButton": "Biohacking: {name}",
     "title": "Aprende sobre péptidos",
     "intro": "Información clara y objetiva sobre cada péptido: qué es, para qué se ha estudiado, cómo se comercializa y cuál es su situación legal. Contenido exclusivamente educativo, sin orientación médica ni recomendaciones de uso.",
     "mathTitle": "El cálculo de dosificación",
